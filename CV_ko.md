@@ -45,9 +45,11 @@ AWS (ECS, RDS, EC2, S3) · Pulumi · Docker · GitHub Actions · Vite · Git · 
 
 ## 💼 경력
 
-### 인메드데이터 (INMED DATA) — 기술본부 · 매니저
+### 인메드데이터 (INMED DATA) — 기술본부 · 리드 프로덕트 엔지니어
 
-**2026.03 ~ 현재** | 풀스택 개발자
+**2026.12.01 ~ 현재** | 기술본부 리더 · 리드 프로덕트 엔지니어 (Lead Product Engineer)
+
+**2026.03 ~ 2026.11** | 기술본부 매니저 · 풀스택 개발자
 
 - 근거문헌 기반 의료정보 AI 검색·채팅 서비스 Metriever(RAG) 개발
 - 백엔드: Go API 서버와 RAG 채팅 엔진, RAGAS 답변 품질 평가
@@ -174,9 +176,9 @@ AWS (ECS, RDS, EC2, S3) · Pulumi · Docker · GitHub Actions · Vite · Git · 
 
 ![CliftonStrengths](images/cliftonStrengths.jpg)
 
-### 애니어그램 — 탐구자 5w6
+### 에니어그램 — 개혁가 1w9
 
-![애니어그램 - 탐구자 5w6](images/enneagram.jpg)
+![에니어그램 - 개혁가 1w9. KEPTI 유형별 총계: 1번 39(기본유형), 2번 14, 3번 17, 4번 17, 5번 34, 6번 25, 7번 17, 8번 22, 9번 30](images/enneagram.jpg)
 
 ### Big 5 성격검사 — OCEAN
 

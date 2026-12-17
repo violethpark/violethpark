@@ -44,9 +44,11 @@ AWS (ECS, RDS, EC2, S3) · Pulumi · Docker · GitHub Actions · Vite · Git · 
 
 ## 💼 Work Experience
 
-### INMED DATA — Technology Division · Manager
+### INMED DATA — Technology Division · Lead Product Engineer
 
-**Mar 2026 – Present** | Full-Stack Developer
+**Dec 1, 2026 – Present** | Technology Division Lead · Lead Product Engineer
+
+**Mar 2026 – Nov 2026** | Technology Division Manager · Full-Stack Developer
 
 - Developing Metriever, an evidence-based medical literature AI search & chat service (RAG)
 - Backend: Go API server, RAG chat engine, and RAGAS answer-quality evaluation
@@ -175,9 +177,9 @@ I'm HyungKwan Park, a full-stack software engineer driven by curiosity and a pas
 
 ![CliftonStrengths](images/cliftonStrengths.jpg)
 
-### Enneagram — Investigator 5w6
+### Enneagram — Reformer 1w9
 
-![Enneagram - Investigator 5w6](images/enneagram.jpg)
+![Enneagram - Reformer 1w9. KEPTI totals by type: type 1 39 (basic type), type 2 14, type 3 17, type 4 17, type 5 34, type 6 25, type 7 17, type 8 22, type 9 30](images/enneagram.jpg)
 
 ### Big Five Personality Test — OCEAN
 

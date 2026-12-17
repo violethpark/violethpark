@@ -57,7 +57,8 @@
 
 | Period | Company | Role |
 |--------|---------|------|
-| Mar 2026 – Present | **INMED DATA** Technology Division | Metriever (medical AI search & chat) · Full-stack + AWS |
+| Dec 1, 2026 – Present | **INMED DATA** Technology Division Lead | Lead Product Engineer |
+| Mar 2026 – Nov 2026 | **INMED DATA** Technology Division Manager | Full-Stack Developer |
 | Jun 2024 – Mar 2026 | **Hypertech** SW Engineering | Korea Arts Welfare Foundation System Maintenance · Owner of 4 systems |
 | May 2022 – Nov 2023 | **Pentaworks** SCP Lab | Emerging Tech PoC · Frontend Lead · Full-Stack Development |
 

@@ -18,6 +18,7 @@ GitHub 프로필 페이지와 CV 사이트(about.violethpark.com)가 어떤 파�
 | [heading-link.ts](heading-link.ts) | 본문 제목 h2~h4의 자기 링크. 제목 안 링크와 그 링크를 감싼 요소는 그대로 두고 밖의 구간만 감싼다. `convert.ts`가 쓰고 `npm test`(`heading-link.test.ts`)가 검사한다 | `CV*.html`의 제목 |
 | [page.ts](page.ts) | 테마 버튼과 현재 절 표시. `convert.ts`가 각 페이지에 인라인한다 | `CV*.html` 안의 스크립트 |
 | [style.css](style.css), [fonts/](fonts/fonts.json), [images/](images/) | CV HTML의 스타일(라이트·고대비 다크, 반응형 3단, 인쇄), 웹폰트 원본(IBM Plex Sans, Sarasa Mono Slab), 이미지 | 사이트에 복사된다. `style.css`·`fonts/`는 루트 한 벌. 본문 글꼴은 잘라서(`subset-fonts.py`) 둔다 |
+| [archive/](archive/) | 이전 검사 보관본(에니어그램 5w6). `build-site.ts`의 복사 목록 밖이라 `images/`와 달리 사이트에 들어가지 않는다 | GitHub의 저장소 화면에서만 보인다 |
 | [build-site.ts](build-site.ts) | 변환된 `CV*.html`로 `_site/`를 만든다(복사, 언어 링크, CNAME, 글꼴 sha256 검사, 글꼴 서브셋). Node가 바로 실행한다(`npm run build-site`) | `_site/` |
 | [subset-fonts.py](subset-fonts.py), [requirements-fonts.txt](requirements-fonts.txt) | IBM Plex Sans를 사이트에 쓰인 글자로 자르고, Reserved Font Name 때문에 `CV Sans`로 이름을 바꾼다. fontTools·brotli는 해시로 고정한다 | `_site/fonts/cv-sans/` |
 | [deploy-cv.yml](.github/workflows/deploy-cv.yml) | main push(감시 경로) 또는 수동 실행 시 변환해 GitHub Pages에 배포 | about.violethpark.com `/`, `/en/`, `/ko/`, `/jp/` |
