@@ -42,7 +42,8 @@ violethpark/
 ├── ruff.toml          # Ruff 규칙
 ├── typings/           # fontTools stub (subset-fonts.py가 쓰는 API만)
 ├── config/lint/       # ESLint 패키지 (TypeScript 6, 따로 npm ci)
-├── images/            # 이미지 자료
+├── images/            # 이미지 자료 (사이트에 복사된다)
+├── archive/           # 이전 검사 보관본 (저장소 전용, 사이트에 복사하지 않는다)
 ├── diagrams/          # ARCHITECTURE.md 그림 (.mmd, .drawio, .drawio.svg)
 └── .github/workflows/
     ├── check.yml      # PR·main push마다 TypeScript·Python 검사
