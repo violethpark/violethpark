@@ -47,7 +47,7 @@ AWS (ECS, RDS, EC2, S3) · Pulumi · Docker · GitHub Actions · Vite · Git · 
 
 ### 인메드데이터 (INMED DATA) — 기술본부 · 리드 프로덕트 엔지니어
 
-**2026.12.01 ~ 현재** | 기술본부 리더 · 리드 프로덕트 엔지니어 (Lead Product Engineer)
+**2026.12.01 ~ 현재** | 기술본부 리더 · 리드 프로덕트 엔지니어
 
 **2026.03 ~ 2026.11** | 기술본부 매니저 · 풀스택 개발자
 
