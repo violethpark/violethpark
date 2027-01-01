@@ -1,4 +1,4 @@
-// Lays out the GitHub Pages site from the converted CV*.html (npm run convert
+// Lays out the static CV site from the converted CV*.html (npm run convert
 // first). deploy-cv.yml runs it; run it locally to check the site before a
 // merge, e.g. `python3 -m http.server -d _site`.
 //
@@ -138,8 +138,6 @@ function build(site: string): void {
   );
   if (readFileSync(style, "utf8").includes("ibm-plex-sans"))
     throw new Error(`${style} still names a Plex original`);
-
-  writeFileSync(`${site}/CNAME`, "about.violethpark.com\n");
 }
 
 // Paths are relative to this file, the out-dir too.
