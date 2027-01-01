@@ -31,6 +31,7 @@ violethpark/
 ├── heading-link.ts    # 본문 제목의 자기 링크 (convert.ts가 사용, heading-link.test.ts로 검사)
 ├── page.ts            # CV HTML에 인라인하는 브라우저 스크립트 (테마, 현재 절)
 ├── build-site.ts      # CV*.html로 배포용 _site/ 구성 (npm run build-site)
+├── cloudflare.config.ts # assets-only Worker about-violethpark-com 설정
 ├── subset-fonts.py    # 본문 글꼴을 사이트 글자로 서브셋 (build-site.ts가 실행)
 ├── requirements-fonts.txt # subset-fonts.py의 fontTools·brotli (해시 고정)
 ├── requirements-dev.txt   # Ruff (해시 고정, requirements-fonts.txt와 같은 venv)
@@ -47,7 +48,7 @@ violethpark/
 ├── diagrams/          # ARCHITECTURE.md 그림 (.mmd, .drawio, .drawio.svg)
 └── .github/workflows/
     ├── check.yml      # PR·main push마다 TypeScript·Python 검사
-    └── deploy-cv.yml  # CV를 GitHub Pages(about.violethpark.com)에 배포
+    └── deploy-cv.yml  # CV를 Cloudflare Workers(about.violethpark.com)에 배포
 ```
 
 ---

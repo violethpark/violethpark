@@ -19,9 +19,10 @@ GitHub 프로필 페이지와 CV 사이트(about.violethpark.com)가 어떤 파�
 | [page.ts](page.ts) | 테마 버튼과 현재 절 표시. `convert.ts`가 각 페이지에 인라인한다 | `CV*.html` 안의 스크립트 |
 | [style.css](style.css), [fonts/](fonts/fonts.json), [images/](images/) | CV HTML의 스타일(라이트·고대비 다크, 반응형 3단, 인쇄), 웹폰트 원본(IBM Plex Sans, Sarasa Mono Slab), 이미지 | 사이트에 복사된다. `style.css`·`fonts/`는 루트 한 벌. 본문 글꼴은 잘라서(`subset-fonts.py`) 둔다 |
 | [archive/](archive/) | 이전 검사 보관본(에니어그램 5w6). `build-site.ts`의 복사 목록 밖이라 `images/`와 달리 사이트에 들어가지 않는다 | GitHub의 저장소 화면에서만 보인다 |
-| [build-site.ts](build-site.ts) | 변환된 `CV*.html`로 `_site/`를 만든다(복사, 언어 링크, CNAME, 글꼴 sha256 검사, 글꼴 서브셋). Node가 바로 실행한다(`npm run build-site`) | `_site/` |
+| [build-site.ts](build-site.ts) | 변환된 `CV*.html`로 `_site/`를 만든다(복사, 언어 링크, 글꼴 sha256 검사, 글꼴 서브셋). Node가 바로 실행한다(`npm run build-site`) | `_site/` |
 | [subset-fonts.py](subset-fonts.py), [requirements-fonts.txt](requirements-fonts.txt) | IBM Plex Sans를 사이트에 쓰인 글자로 자르고, Reserved Font Name 때문에 `CV Sans`로 이름을 바꾼다. fontTools·brotli는 해시로 고정한다 | `_site/fonts/cv-sans/` |
-| [deploy-cv.yml](.github/workflows/deploy-cv.yml) | main push(감시 경로) 또는 수동 실행 시 변환해 GitHub Pages에 배포 | about.violethpark.com `/`, `/en/`, `/ko/`, `/jp/` |
+| [cloudflare.config.ts](cloudflare.config.ts) | assets-only Worker `about-violethpark-com` 설정. `cf deploy _site`가 이 이름으로 정적 자산을 올린다 | about.violethpark.com |
+| [deploy-cv.yml](.github/workflows/deploy-cv.yml) | main push(감시 경로) 또는 수동 실행 시 변환해 Cloudflare Workers Static Assets에 배포 | about.violethpark.com `/`, `/en/`, `/ko/`, `/jp/` |
 | [check.yml](.github/workflows/check.yml) | 모든 PR과 main push에서 추적하는 JavaScript 파일이 없는지 보고, TypeScript(tsc, `npm test`, ESLint, Prettier)와 `subset-fonts.py`(Pyright strict, Ruff)를 검사하고, 사이트를 `_site`처럼 만들어 본다(배포는 `deploy-cv.yml`). `ubuntu-26.04` runner 위의 고정한 Debian 컨테이너에서, uv로 받은 Python 3.15(workspace Dev Container와 같은 python-build-standalone)로 돈다 | PR 검사 결과 |
 | [tsconfig.json](tsconfig.json), [config/lint/](config/lint/eslint.config.ts), [.prettierignore](.prettierignore), [pyrightconfig.json](pyrightconfig.json), [ruff.toml](ruff.toml), [typings/](typings/fontTools/), [requirements-dev.txt](requirements-dev.txt) | 검사 설정. 엄격 옵션과 규칙은 violethpark/workspace `.devcontainer`를 따른다. ESLint는 TypeScript 6이 필요해 `config/lint/` 패키지에 따로 두고, fontTools는 쓰는 API만 stub(`typings/`)으로 둔다 | `npm run typecheck`, `test`, `lint`, `format:check`, `pyright`, `ruff` |
 | `CV*.html`, `_site/` | 변환 결과와 사이트. gitignore 대상이라 커밋하지 않는다 | 로컬 확인용 |

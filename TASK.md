@@ -107,13 +107,13 @@
   - `style.css`와 `fonts/`가 함께 존재해야 HTML이 올바르게 렌더링된다.
   - `node_modules`가 없는 경우 `npm install`을 먼저 실행한다.
 
-### Task 7. GitHub Pages 배포 (GitHub Actions)
+### Task 7. Cloudflare Workers 배포 (GitHub Actions)
 
 - **입력:** `CV*.md`, `convert.ts`, `page.ts`, `style.css`, `fonts/`, `images/`
   (`CV*.html`은 워크플로가 직접 만든다)
-- **출력:** GitHub Pages (`https://about.violethpark.com/`)
+- **출력:** Cloudflare Workers Static Assets (`https://about.violethpark.com/`)
 - **목표:** CV*.md를 HTML로 변환해 언어별 경로(`/`, `/en/`, `/ko/`, `/jp/`)로
-  GitHub Pages에 자동 배포
+  Cloudflare Workers에 자동 배포
 - **워크플로우:** `.github/workflows/deploy-cv.yml` (감시 경로와 배포 단계의 정본)
 - **주의사항:**
   - `main` 브랜치 push에서 감시 경로(`deploy-cv.yml`의 `paths`)가 바뀌면 자동 실행된다.
@@ -128,9 +128,9 @@
   - 로컬 확인: `python3 -m venv .venv-fonts && .venv-fonts/bin/pip install --require-hashes -r requirements-fonts.txt`
     한 번, 그다음 `npm run convert && PYTHON=.venv-fonts/bin/python npm run build-site`,
     `python3 -m http.server -d _site`.
-  - GitHub 저장소 Settings → Pages → Source를 **GitHub Actions**로 설정해야 한다.
-  - 커스텀 도메인: `about.violethpark.com` (워크플로가 `CNAME`을 쓴다).
-    `https://violethpark.github.io/violethpark/`는 이 도메인으로 리디렉션된다.
+  - Worker 이름은 `cloudflare.config.ts`의 `about-violethpark-com`이다.
+    `cf deploy _site`가 `_site/`를 assets-only Worker로 올린다.
+  - 커스텀 도메인: `about.violethpark.com`. GitHub Pages용 `CNAME` 파일은 만들지 않는다.
 
 ---
 
@@ -142,4 +142,4 @@
 - [x] CV.md 이미지/자료 추가 완료 (사용자 확인 후)
 - [x] 다국어 버전 생성 완료 (CV_ko.md, CV_jp.md, README_ko.md, README_jp.md)
 - [x] CV*.html 생성 완료 (convert.ts 실행, CV.html, CV_ko.html, CV_jp.html)
-- [x] GitHub Pages 배포 설정 완료 (GitHub Actions 워크플로우)
+- [x] Cloudflare Workers 배포 설정 완료 (GitHub Actions 워크플로우)

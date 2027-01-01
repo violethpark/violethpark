@@ -24,6 +24,7 @@
   },
   "include": [
     "build-site.ts",
+    "cloudflare.config.ts",
     "convert.ts",
     "heading-link.ts",
     "heading-link.test.ts",

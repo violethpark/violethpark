@@ -16,6 +16,7 @@
   },
   "devDependencies": {
     "@types/node": "26.6.6",
+    "cf": "1.4.0",
     "prettier": "3.10.0",
     "pyright": "1.1.414",
     "typescript": "7.0.2"

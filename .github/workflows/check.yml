@@ -1,8 +1,9 @@
 name: Check
 
 # Type checks, lint, and format of the build scripts and their settings:
-# TypeScript (convert.ts, page.ts, build-site.ts) and subset-fonts.py, then a
-# build of the site. The job runs in a pinned Debian container; uv installs
+# TypeScript (convert.ts, page.ts, build-site.ts, cloudflare.config.ts) and
+# subset-fonts.py, then a build of the site. The job runs in a pinned Debian
+# container; uv installs
 # the Python that pyrightconfig.json and ruff.toml target (Debian's is 3.13),
 # the python-build-standalone build violethpark/workspace's Dev Container uses.
 on:
