@@ -4,10 +4,18 @@ export default defineConfig({
   worker: {
     name: "about-violethpark-com",
     compatibilityDate: "2027-01-02",
-    workersDev: true,
+    workersDev: false,
+    previewUrls: false,
     domains: ["about.violethpark.com"],
     assets: {
       htmlHandling: "auto-trailing-slash",
+      notFoundHandling: "404-page",
+    },
+    observability: {
+      enabled: true,
+      logs: { enabled: true },
+      traces: { enabled: true },
+      issues: { enabled: true },
     },
   },
 });

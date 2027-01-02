@@ -6,6 +6,8 @@ on:
     paths:
       - "CV*.md"
       - "style.css"
+      - "404.html"
+      - "_headers"
       - "convert.ts"
       - "heading-link.ts"
       - "page.ts"
