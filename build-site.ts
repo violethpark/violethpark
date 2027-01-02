@@ -93,6 +93,8 @@ function build(site: string): void {
   // reaches by a path relative to itself. The text font is cut to the
   // characters of the pages below, once their links are final.
   cpSync("style.css", `${site}/style.css`);
+  cpSync("404.html", `${site}/404.html`);
+  cpSync("_headers", `${site}/_headers`);
   cpSync("fonts/sarasa-mono-slab", `${site}/fonts/sarasa-mono-slab`, {
     recursive: true,
   });
